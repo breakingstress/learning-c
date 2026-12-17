@@ -32,6 +32,8 @@ int min(int int_arr[], size_t size) {
 
         if (min > int_arr[i]) min = int_arr[i];
     }
+
+    return min;
 }
 
 /* iterates through an array of integers and returns the largest integer */
@@ -46,6 +48,8 @@ int max(int int_arr[], size_t size) {
 
         if (max < int_arr[i]) max = int_arr[i];
     }
+
+    return max;
 }
 
 /* calculates and returns the sum of an integer array */
